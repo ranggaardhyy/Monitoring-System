@@ -111,7 +111,7 @@ proxy: {
   '/api': 'http://localhost:5000',
   '/uploads': 'http://localhost:5000'
 }
-Usage
+
 Open your browser at http://localhost:5173
 
 Dashboard will display all registered agents and their stats
